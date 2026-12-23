@@ -21,7 +21,7 @@ export function VerificationPanel({ enclave, verified }: { enclave: Enclave; ver
         </span>
         <div>
           <h2 className="font-semibold">Model Verification</h2>
-          <p className="text-xs text-stone-500">by the SASH Registry</p>
+          <p className="text-xs text-stone-500">by OpenClaims</p>
         </div>
       </header>
 
